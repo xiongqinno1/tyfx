@@ -8,8 +8,10 @@ from datetime import datetime
 OUTPUT_DIR = "output"
 
 files = [
-    ("http://www.xn--sss604efuw.net/tv/", os.path.join(OUTPUT_DIR, "ftr.json")),
-    ("http://xn--z7x900a.net/tv",          os.path.join(OUTPUT_DIR, "fm.json")),
+    ("http://www.xn--sss604efuw.net/tv/", os.path.join(OUTPUT_DIR, "fty.json")),
+    ("https://szyyds.cn/tv/x.json", "xm.json"),
+    ("http://xhztv.top/xhz", "xhz.json"),
+	("https://6296.kstore.vip/facat.json","fm.json"),
 ]
 
 
