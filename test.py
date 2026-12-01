@@ -9,9 +9,9 @@ OUTPUT_DIR = "output"
 
 files = [
     ("http://www.xn--sss604efuw.net/tv/", os.path.join(OUTPUT_DIR, "fty.json")),
-    ("https://szyyds.cn/tv/x.json", "xm.json"),
-    ("http://xhztv.top/xhz", "xhz.json"),
-	("https://6296.kstore.vip/facat.json","fm.json"),
+    ("https://szyyds.cn/tv/x.json", os.path.join(OUTPUT_DIR, "xm.json")),
+    ("http://xhztv.top/xhz", os.path.join(OUTPUT_DIR, "xhz.json")),
+	("https://6296.kstore.vip/facat.json",os.path.join(OUTPUT_DIR, "fm.json")),
 ]
 
 
